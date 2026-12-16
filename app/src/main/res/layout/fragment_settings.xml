@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Manual Entry Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MANUAL ENTRY"
+            android:textColor="#555555"
+            android:textSize="11sp"
+            android:letterSpacing="0.15"
+            android:paddingBottom="12dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_add_entry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+ Add Naam from today / past"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="10dp"
+            app:backgroundTint="#1B5E20"
+            app:cornerRadius="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_subtract_entry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="– Remove Naam from today / past"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="24dp"
+            app:backgroundTint="#B71C1C"
+            app:cornerRadius="8dp" />
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#111111"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Hourly Reminders Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HOURLY REMINDERS"
+            android:textColor="#555555"
+            android:textSize="11sp"
+            android:letterSpacing="0.15"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Get a unique reminder every hour to do Naam Jap"
+            android:textColor="#444444"
+            android:textSize="12sp"
+            android:paddingBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:id="@+id/tv_reminder_status"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/reminders_enabled"
+                android:textColor="#AAAAAA"
+                android:textSize="14sp" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switch_reminders"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                app:thumbTint="@color/colorPrimary"
+                app:trackTint="#1A3A5C" />
+
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#111111"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Label Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CHANGE NAAM LABEL"
+            android:textColor="#555555"
+            android:textSize="11sp"
+            android:letterSpacing="0.15"
+            android:paddingBottom="12dp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            app:boxStrokeColor="#333333"
+            app:hintTextColor="#888888"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_naam_label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Naam Label"
+                android:inputType="text"
+                android:textColor="#FFFFFF"
+                android:maxLength="30" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_save_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SAVE"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="24dp"
+            app:backgroundTint="@color/colorPrimary"
+            app:cornerRadius="8dp" />
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#111111"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Manual Streak Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="UPDATE STREAK MANUALLY"
+            android:textColor="#555555"
+            android:textSize="11sp"
+            android:letterSpacing="0.15"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Override the streak count shown on the main screen — useful after a reinstall or restoring a backup"
+            android:textColor="#444444"
+            android:textSize="12sp"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tv_current_streak_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Currently showing: 0 (auto)"
+            android:textColor="#AAAAAA"
+            android:textSize="13sp"
+            android:paddingBottom="12dp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            app:boxStrokeColor="#333333"
+            app:hintTextColor="#888888"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_streak_value"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Streak (days)"
+                android:inputType="number"
+                android:textColor="#FFFFFF"
+                android:maxLength="6" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_save_streak"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="SAVE"
+                android:textColor="#FFFFFF"
+                app:backgroundTint="@color/colorPrimary"
+                app:cornerRadius="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_reset_streak_auto"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:text="USE AUTO"
+                android:textColor="#AAAAAA"
+                app:backgroundTint="@android:color/transparent"
+                app:strokeColor="#333333"
+                app:strokeWidth="1dp"
+                app:cornerRadius="8dp" />
+
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#111111"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Reset Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RESET ALL DATA"
+            android:textColor="#555555"
+            android:textSize="11sp"
+            android:letterSpacing="0.15"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Permanently delete all history and streak"
+            android:textColor="#444444"
+            android:textSize="12sp"
+            android:paddingBottom="12dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_reset_all"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RESET ALL DATA"
+            android:textColor="#EF5350"
+            app:backgroundTint="@android:color/transparent"
+            app:strokeColor="#EF5350"
+            app:strokeWidth="1dp"
+            app:cornerRadius="8dp" />
+
+    </LinearLayout>
+</ScrollView>

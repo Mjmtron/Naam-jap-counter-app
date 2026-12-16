@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#4A6FA5</color>
+    <color name="colorPrimaryVariant">#2E5080</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#4A6FA5</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorMilestone">#2E7D32</color>
+    <color name="colorSubtract">#C62828</color>
+    <color name="colorBackground">#000000</color>
+    <color name="colorSurface">#0D0D0D</color>
+    <color name="colorOnBackground">#FFFFFF</color>
+    <color name="colorOnSurface">#FFFFFF</color>
+
+    <!-- Trophy tiers -->
+    <color name="tierBronze">#B87333</color>
+    <color name="tierSilver">#C0C0C8</color>
+    <color name="tierGold">#FFD700</color>
+    <color name="tierPlatinum">#8FD8E8</color>
+    <color name="tierDiamond">#7FF7FF</color>
+    <color name="tierCosmic">#C77DFF</color>
+    <color name="colorLocked">#3A3A3A</color>
+</resources>

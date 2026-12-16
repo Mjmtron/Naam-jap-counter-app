@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Custom badge emblem: hexagonal shield with an inner rising-sun / diya-flame
+     motif, used for every trophy. Colour comes from tint applied at runtime
+     based on trophy tier — this is the ONE vector reused across all trophies. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Outer hex shield -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="2.2"
+        android:pathData="M24,2 L43,13 L43,35 L24,46 L5,35 L5,13 Z" />
+
+    <!-- Inner hex (depth ring) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="1"
+        android:pathData="M24,7 L38,15.5 L38,32.5 L24,41 L10,32.5 L10,15.5 Z" />
+
+    <!-- Center flame / rising-sun emblem -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M24,13 C27,18 29,21 27,25 C26.3,26.5 24.7,27 24,27 C23.3,27 21.7,26.5 21,25 C19,21 21,18 24,13 Z M24,27 C27.5,27 30,29.5 30,33 C30,36.5 27.3,39 24,39 C20.7,39 18,36.5 18,33 C18,29.5 20.5,27 24,27 Z" />
+</vector>

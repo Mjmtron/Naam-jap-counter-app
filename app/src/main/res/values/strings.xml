@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NaamJap</string>
+    <string name="remove_naam_entry">Remove Naam Entry</string>
+    <string name="add_naam_entry">Add Naam Entry</string>
+    <string name="btn_naam">NAAM</string>
+    <string name="btn_mala">MALA</string>
+    <string name="entry_count_hint">Enter count</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="settings">Settings</string>
+    <string name="trophies">Trophies</string>
+    <string name="milestone_reached">Milestone Reached</string>
+    <string name="reset_all_data">Reset All Data</string>
+    <string name="streak_label">STREAK</string>
+    <string name="widget_label">NaamJap Counter</string>
+    <string name="widget_description">Shows today\'s naam count and lets you tap to add naam from your home screen.</string>
+    <string name="reminders_enabled">Hourly reminders ON</string>
+    <string name="reminders_disabled">Hourly reminders OFF</string>
+</resources>
